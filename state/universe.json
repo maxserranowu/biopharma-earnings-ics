@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-21T20:42:45.306842+00:00",
+ "built_at": "2026-11-28T23:52:10.865910+00:00",
  "companies": {
   "AAPG": {
    "cik": "0002023311",
@@ -140,16 +140,6 @@
    "sic": "2834",
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "ACET"
-  },
-  "ACHV": {
-   "cik": "0000949858",
-   "exchange": "Nasdaq",
-   "ir_url": "",
-   "market_cap": null,
-   "name": "ACHIEVE LIFE SCIENCES, INC.",
-   "sic": "2835",
-   "sic_description": "In Vitro & In Vivo Diagnostic Substances",
-   "ticker": "ACHV"
   },
   "ACIU": {
    "cik": "0001651625",
@@ -941,6 +931,16 @@
    "sic_description": "Biological Products, (No Diagnostic Substances)",
    "ticker": "AVXL"
   },
+  "AVZO": {
+   "cik": "0001739410",
+   "exchange": "Nasdaq",
+   "ir_url": "",
+   "market_cap": null,
+   "name": "Avenzo Therapeutics, Inc.",
+   "sic": "2834",
+   "sic_description": "Pharmaceutical Preparations",
+   "ticker": "AVZO"
+  },
   "AXSM": {
    "cik": "0001579428",
    "exchange": "Nasdaq",
@@ -1621,6 +1621,16 @@
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "CLRB"
   },
+  "CLYD": {
+   "cik": "0002094256",
+   "exchange": "Nasdaq",
+   "ir_url": "",
+   "market_cap": null,
+   "name": "Clywedog Therapeutics Holdings, Inc.",
+   "sic": "2834",
+   "sic_description": "Pharmaceutical Preparations",
+   "ticker": "CLYD"
+  },
   "CLYM": {
    "cik": "0001768446",
    "exchange": "Nasdaq",
@@ -1980,6 +1990,16 @@
    "sic": "2834",
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "CURX"
+  },
+  "CUVL": {
+   "cik": "0001290877",
+   "exchange": "Nasdaq",
+   "ir_url": "",
+   "market_cap": null,
+   "name": "Clinuvel Pharmaceuticals Ltd",
+   "sic": "2834",
+   "sic_description": "Pharmaceutical Preparations",
+   "ticker": "CUVL"
   },
   "CVKD": {
    "cik": "0001937993",
@@ -3611,16 +3631,6 @@
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "KPRX"
   },
-  "KPTI": {
-   "cik": "0001503802",
-   "exchange": "Nasdaq",
-   "ir_url": "",
-   "market_cap": null,
-   "name": "Karyopharm Therapeutics Inc.",
-   "sic": "2834",
-   "sic_description": "Pharmaceutical Preparations",
-   "ticker": "KPTI"
-  },
   "KROS": {
    "cik": "0001664710",
    "exchange": "Nasdaq",
@@ -4986,7 +4996,7 @@
    "exchange": "Nasdaq",
    "ir_url": "",
    "market_cap": null,
-   "name": "Passage BIO, Inc.",
+   "name": "Remix Therapeutics, Inc.",
    "sic": "2836",
    "sic_description": "Biological Products, (No Diagnostic Substances)",
    "ticker": "PASG"
@@ -5461,6 +5471,16 @@
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "QUCY"
   },
+  "QUIT": {
+   "cik": "0000949858",
+   "exchange": "Nasdaq",
+   "ir_url": "",
+   "market_cap": null,
+   "name": "ACHIEVE LIFE SCIENCES, INC.",
+   "sic": "2835",
+   "sic_description": "In Vitro & In Vivo Diagnostic Substances",
+   "ticker": "QUIT"
+  },
   "QURE": {
    "cik": "0001590560",
    "exchange": "Nasdaq",
@@ -5670,16 +5690,6 @@
    "sic": "2834",
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "RLMD"
-  },
-  "RLYB": {
-   "cik": "0001739410",
-   "exchange": "Nasdaq",
-   "ir_url": "",
-   "market_cap": null,
-   "name": "Rallybio Corp",
-   "sic": "2834",
-   "sic_description": "Pharmaceutical Preparations",
-   "ticker": "RLYB"
   },
   "RMTI": {
    "cik": "0001041024",
