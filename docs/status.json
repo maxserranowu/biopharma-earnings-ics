@@ -1,7 +1,7 @@
 {
  "total_events": 1823,
  "new": 0,
- "updated": 25,
+ "updated": 51,
  "universe_size": 720,
  "feed_all-1": 577,
  "feed_all-2": 610,
@@ -13,25 +13,25 @@
    "name": "all-1",
    "file": "biopharma-earnings-1.ics",
    "events": 577,
-   "bytes": 391322
+   "bytes": 391430
   },
   {
    "name": "all-2",
    "file": "biopharma-earnings-2.ics",
    "events": 610,
-   "bytes": 410717
+   "bytes": 410844
   },
   {
    "name": "all-3",
    "file": "biopharma-earnings-3.ics",
    "events": 574,
-   "bytes": 387005
+   "bytes": 387185
   },
   {
    "name": "hcrx",
    "file": "biopharma-earnings-hcrx.ics",
    "events": 63,
-   "bytes": 144854
+   "bytes": 144914
   },
   {
    "name": "majors",
