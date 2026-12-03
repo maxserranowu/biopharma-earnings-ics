@@ -1,43 +1,43 @@
 {
- "total_events": 1826,
+ "total_events": 1829,
  "new": 3,
- "updated": 57,
+ "updated": 36,
  "universe_size": 720,
- "feed_all-1": 580,
- "feed_all-2": 610,
+ "feed_all-1": 574,
+ "feed_all-2": 604,
  "feed_all-3": 574,
  "feed_hcrx": 63,
- "feed_majors": 34,
+ "feed_majors": 32,
  "feeds": [
   {
    "name": "all-1",
    "file": "biopharma-earnings-1.ics",
-   "events": 580,
-   "bytes": 393175
+   "events": 574,
+   "bytes": 388389
   },
   {
    "name": "all-2",
    "file": "biopharma-earnings-2.ics",
-   "events": 610,
-   "bytes": 410895
+   "events": 604,
+   "bytes": 406322
   },
   {
    "name": "all-3",
    "file": "biopharma-earnings-3.ics",
    "events": 574,
-   "bytes": 387390
+   "bytes": 387467
   },
   {
    "name": "hcrx",
    "file": "biopharma-earnings-hcrx.ics",
    "events": 63,
-   "bytes": 144983
+   "bytes": 144981
   },
   {
    "name": "majors",
    "file": "biopharma-earnings-majors.ics",
-   "events": 34,
-   "bytes": 77122
+   "events": 32,
+   "bytes": 72073
   }
  ]
 }
