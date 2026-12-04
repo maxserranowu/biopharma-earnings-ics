@@ -12,98 +12,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT120M
 X-PUBLISHED-TTL:PT120M
 COLOR:seagreen
 BEGIN:VEVENT
-UID:AMGN-FY2026Q3@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
-SEQUENCE:5
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:AMGN Q3 2026 Earnings Call (time TBD)
-DESCRIPTION:AMGEN INC\nTicker: AMGN\nQuarter: Q3 2026\nDate/Time: 2026-11-0
- 3 - time to be announced\nStatus: Expected (date not yet company-confirmed
- )\n\nWebcast: Not yet published\nDial-In: Not yet published\nInvestor Rela
- tions: Not yet published\nEarnings Release: https://www.sec.gov/Archives/e
- dgar/data/318154/000031815426000153/amgn-20261103.htm\nPresentation: Not y
- et published\nReplay: Not yet published\n\nSources: nasdaq\nLast updated: 
- 2026-11-25T02:32:10Z  (revision 5)
-X-ALT-DESC;FMTTYPE=text/html:<html><body style="font-family:Segoe UI\,Arial
- \,sans-serif\;font-size:11pt"><p><b>AMGEN INC</b> (AMGN)<br>Q3 2026 &middo
- t\; 2026-11-03 - time to be announced<br><span style='color:#666'>Expected
-  (date not yet company-confirmed)</span></p><table cellspacing='0' cellpad
- ding='0'><tr><td style='padding:2px 12px 2px 0'><b>Webcast</b></td><td sty
- le='padding:2px 0'><i>Not yet published</i></td></tr><tr><td style='paddin
- g:2px 12px 2px 0'><b>Dial-In</b></td><td style='padding:2px 0'><i>Not yet 
- published</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Investor 
- Relations</b></td><td style='padding:2px 0'><i>Not yet published</i></td><
- /tr><tr><td style='padding:2px 12px 2px 0'><b>Earnings Release</b></td><td
-  style='padding:2px 0'><a href="https://www.sec.gov/Archives/edgar/data/31
- 8154/000031815426000153/amgn-20261103.htm">https://www.sec.gov/Archives/ed
- gar/data/318154/000031815426000153/amgn&hellip\;</a></td></tr><tr><td styl
- e='padding:2px 12px 2px 0'><b>Presentation</b></td><td style='padding:2px 
- 0'><i>Not yet published</i></td></tr><tr><td style='padding:2px 12px 2px 0
- '><b>Replay</b></td><td style='padding:2px 0'><i>Not yet published</i></td
- ></tr></table><p style='color:#888\;font-size:9pt'>Sources: nasdaq &middot
- \; Last updated 2026-11-25T02:32:10Z (rev 5)</p></body></html>
-URL;VALUE=URI:https://www.sec.gov/Archives/edgar/data/318154/00003181542600
- 0153/amgn-20261103.htm
-LOCATION:https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/
- amgn-20261103.htm
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-CATEGORIES:Earnings,Biopharma
-LAST-MODIFIED:20261125T023210Z
-CREATED:20260908T044009Z
-X-BIOPHARMA-TICKER:AMGN
-X-BIOPHARMA-CONFIDENCE:unknown
-END:VEVENT
-BEGIN:VEVENT
-UID:PFE-FY2026Q3@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
-SEQUENCE:5
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:PFE Q3 2026 Earnings Call (time TBD)
-DESCRIPTION:PFIZER INC\nTicker: PFE\nQuarter: Q3 2026\nDate/Time: 2026-11-0
- 3 - time to be announced\nStatus: Expected (date not yet company-confirmed
- )\n\nWebcast: Not yet published\nDial-In: Not yet published\nInvestor Rela
- tions: Not yet published\nEarnings Release: https://www.sec.gov/Archives/e
- dgar/data/78003/000007800326000125/pfe-20261103.htm\nPresentation: Not yet
-  published\nReplay: Not yet published\n\nSources: nasdaq\nLast updated: 20
- 26-11-25T02:32:10Z  (revision 5)
-X-ALT-DESC;FMTTYPE=text/html:<html><body style="font-family:Segoe UI\,Arial
- \,sans-serif\;font-size:11pt"><p><b>PFIZER INC</b> (PFE)<br>Q3 2026 &middo
- t\; 2026-11-03 - time to be announced<br><span style='color:#666'>Expected
-  (date not yet company-confirmed)</span></p><table cellspacing='0' cellpad
- ding='0'><tr><td style='padding:2px 12px 2px 0'><b>Webcast</b></td><td sty
- le='padding:2px 0'><i>Not yet published</i></td></tr><tr><td style='paddin
- g:2px 12px 2px 0'><b>Dial-In</b></td><td style='padding:2px 0'><i>Not yet 
- published</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Investor 
- Relations</b></td><td style='padding:2px 0'><i>Not yet published</i></td><
- /tr><tr><td style='padding:2px 12px 2px 0'><b>Earnings Release</b></td><td
-  style='padding:2px 0'><a href="https://www.sec.gov/Archives/edgar/data/78
- 003/000007800326000125/pfe-20261103.htm">https://www.sec.gov/Archives/edga
- r/data/78003/000007800326000125/pfe-2&hellip\;</a></td></tr><tr><td style=
- 'padding:2px 12px 2px 0'><b>Presentation</b></td><td style='padding:2px 0'
- ><i>Not yet published</i></td></tr><tr><td style='padding:2px 12px 2px 0'>
- <b>Replay</b></td><td style='padding:2px 0'><i>Not yet published</i></td><
- /tr></table><p style='color:#888\;font-size:9pt'>Sources: nasdaq &middot\;
-  Last updated 2026-11-25T02:32:10Z (rev 5)</p></body></html>
-URL;VALUE=URI:https://www.sec.gov/Archives/edgar/data/78003/000007800326000
- 125/pfe-20261103.htm
-LOCATION:https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/p
- fe-20261103.htm
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CLASS:PUBLIC
-CATEGORIES:Earnings,Biopharma
-LAST-MODIFIED:20261125T023210Z
-CREATED:20260908T044009Z
-X-BIOPHARMA-TICKER:PFE
-X-BIOPHARMA-CONFIDENCE:unknown
-END:VEVENT
-BEGIN:VEVENT
 UID:UTHR-FY2026Q3@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:6
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
@@ -149,7 +59,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:ELAN-FY2026Q3@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:4
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
@@ -195,7 +105,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:JNJ-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:5
 DTSTART:20270126T213000Z
 DTEND:20270126T223000Z
@@ -235,48 +145,47 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:REGN-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
-SEQUENCE:3
+DTSTAMP:20261204T094522Z
+SEQUENCE:4
 DTSTART:20270128T213000Z
 DTEND:20270128T223000Z
-SUMMARY:CANCELLED: REGN Q4 2026 Earnings Call
+SUMMARY:REGN Q4 2026 Earnings Call (est. time)
 DESCRIPTION:REGENERON PHARMACEUTICALS\, INC.\nTicker: REGN\nQuarter: Q4 202
  6\nDate/Time: Thursday\, January 28\, 2027 at 4:30 PM ET  (estimated)\nSta
- tus: Cancelled / withdrawn\n\nWebcast: Not yet published\nDial-In: Not yet
-  published\nInvestor Relations: Not yet published\nEarnings Release: Not y
- et published\nPresentation: Not yet published\nReplay: Not yet published\n
- \nNo longer appears in any source\; treated as cancelled or withdrawn.\n\n
- Sources: finnhub\nLast updated: 2026-10-04T18:14:32Z  (revision 3)
+ tus: Expected (date not yet company-confirmed)\n\nWebcast: Not yet publish
+ ed\nDial-In: Not yet published\nInvestor Relations: Not yet published\nEar
+ nings Release: Not yet published\nPresentation: Not yet published\nReplay:
+  Not yet published\n\nSources: finnhub\nLast updated: 2026-12-04T09:45:22Z
+   (revision 4)
 X-ALT-DESC;FMTTYPE=text/html:<html><body style="font-family:Segoe UI\,Arial
  \,sans-serif\;font-size:11pt"><p><b>REGENERON PHARMACEUTICALS\, INC.</b> (
  REGN)<br>Q4 2026 &middot\; Thursday\, January 28\, 2027 at 4:30 PM ET  (es
- timated)<br><span style='color:#666'>Cancelled / withdrawn</span></p><tabl
- e cellspacing='0' cellpadding='0'><tr><td style='padding:2px 12px 2px 0'><
- b>Webcast</b></td><td style='padding:2px 0'><i>Not yet published</i></td><
- /tr><tr><td style='padding:2px 12px 2px 0'><b>Dial-In</b></td><td style='p
- adding:2px 0'><i>Not yet published</i></td></tr><tr><td style='padding:2px
-  12px 2px 0'><b>Investor Relations</b></td><td style='padding:2px 0'><i>No
- t yet published</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Ear
- nings Release</b></td><td style='padding:2px 0'><i>Not yet published</i></
- td></tr><tr><td style='padding:2px 12px 2px 0'><b>Presentation</b></td><td
-  style='padding:2px 0'><i>Not yet published</i></td></tr><tr><td style='pa
- dding:2px 12px 2px 0'><b>Replay</b></td><td style='padding:2px 0'><i>Not y
- et published</i></td></tr></table><p>No longer appears in any source\; tre
- ated as cancelled or withdrawn.</p><p style='color:#888\;font-size:9pt'>So
- urces: finnhub &middot\; Last updated 2026-10-04T18:14:32Z (rev 3)</p></bo
- dy></html>
-STATUS:CANCELLED
+ timated)<br><span style='color:#666'>Expected (date not yet company-confir
+ med)</span></p><table cellspacing='0' cellpadding='0'><tr><td style='paddi
+ ng:2px 12px 2px 0'><b>Webcast</b></td><td style='padding:2px 0'><i>Not yet
+  published</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Dial-In<
+ /b></td><td style='padding:2px 0'><i>Not yet published</i></td></tr><tr><t
+ d style='padding:2px 12px 2px 0'><b>Investor Relations</b></td><td style='
+ padding:2px 0'><i>Not yet published</i></td></tr><tr><td style='padding:2p
+ x 12px 2px 0'><b>Earnings Release</b></td><td style='padding:2px 0'><i>Not
+  yet published</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Pres
+ entation</b></td><td style='padding:2px 0'><i>Not yet published</i></td></
+ tr><tr><td style='padding:2px 12px 2px 0'><b>Replay</b></td><td style='pad
+ ding:2px 0'><i>Not yet published</i></td></tr></table><p style='color:#888
+ \;font-size:9pt'>Sources: finnhub &middot\; Last updated 2026-12-04T09:45:
+ 22Z (rev 4)</p></body></html>
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Earnings,Biopharma
-LAST-MODIFIED:20261004T181432Z
+LAST-MODIFIED:20261204T094522Z
 CREATED:20260730T221607Z
 X-BIOPHARMA-TICKER:REGN
 X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:AMGN-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270201T213000Z
 DTEND:20270201T223000Z
@@ -316,7 +225,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:PFE-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270201T213000Z
 DTEND:20270201T223000Z
@@ -356,7 +265,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:ABBV-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270202T213000Z
 DTEND:20270202T223000Z
@@ -396,7 +305,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:LLY-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270202T130000Z
 DTEND:20270202T140000Z
@@ -436,7 +345,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:MRK-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270202T213000Z
 DTEND:20270202T223000Z
@@ -476,7 +385,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:BMY-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270203T213000Z
 DTEND:20270203T223000Z
@@ -517,7 +426,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:BIIB-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270204T213000Z
 DTEND:20270204T223000Z
@@ -557,7 +466,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:GILD-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270208T213000Z
 DTEND:20270208T223000Z
@@ -597,7 +506,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:VRTX-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270210T213000Z
 DTEND:20270210T223000Z
@@ -638,7 +547,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:ELAN-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270222T213000Z
 DTEND:20270222T223000Z
@@ -679,7 +588,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:JAZZ-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270222T213000Z
 DTEND:20270222T223000Z
@@ -720,7 +629,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:UTHR-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:3
 DTSTART:20270223T213000Z
 DTEND:20270223T223000Z
@@ -761,7 +670,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:JNJ-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
@@ -799,7 +708,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:ABBV-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
@@ -839,7 +748,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:BIIB-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
@@ -879,7 +788,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:REGN-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
@@ -919,7 +828,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:AMGN-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
@@ -959,7 +868,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:BMY-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
@@ -999,7 +908,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:LLY-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
@@ -1039,7 +948,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:MRK-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
@@ -1079,7 +988,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:JAZZ-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -1119,7 +1028,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:PFE-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -1159,7 +1068,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:VRTX-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -1199,7 +1108,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:ELAN-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
@@ -1239,7 +1148,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:UTHR-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
@@ -1279,7 +1188,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:GILD-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261203T163832Z
+DTSTAMP:20261204T094522Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
