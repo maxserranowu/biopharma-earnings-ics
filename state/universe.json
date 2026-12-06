@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28T23:52:10.865910+00:00",
+ "built_at": "2026-12-06T03:26:56.773102+00:00",
  "companies": {
   "AAPG": {
    "cik": "0002023311",
@@ -1200,16 +1200,6 @@
    "sic": "2834",
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "BIVI"
-  },
-  "BKHA": {
-   "cik": "0002000775",
-   "exchange": "Nasdaq",
-   "ir_url": "",
-   "market_cap": null,
-   "name": "Vesicor Therapeutics Holdings, Inc.",
-   "sic": "2836",
-   "sic_description": "Biological Products, (No Diagnostic Substances)",
-   "ticker": "BKHA"
   },
   "BLRX": {
    "cik": "0001498403",
@@ -3011,16 +3001,6 @@
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "IBIO"
   },
-  "IBO": {
-   "cik": "0001834105",
-   "exchange": "NYSE",
-   "ir_url": "",
-   "market_cap": null,
-   "name": "IMPACT BIOMEDICAL INC.",
-   "sic": "2834",
-   "sic_description": "Pharmaceutical Preparations",
-   "ticker": "IBO"
-  },
   "IBRX": {
    "cik": "0001326110",
    "exchange": "Nasdaq",
@@ -4571,6 +4551,16 @@
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "NNVC"
   },
+  "NORD": {
+   "cik": "0001011060",
+   "exchange": "Nasdaq",
+   "ir_url": "",
+   "market_cap": null,
+   "name": "Nordicus Partners Corp",
+   "sic": "2836",
+   "sic_description": "Biological Products, (No Diagnostic Substances)",
+   "ticker": "NORD"
+  },
   "NRC": {
    "cik": "0000070487",
    "exchange": "Nasdaq",
@@ -5040,16 +5030,6 @@
    "sic": "2834",
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "PBYI"
-  },
-  "PCRX": {
-   "cik": "0001396814",
-   "exchange": "Nasdaq",
-   "ir_url": "",
-   "market_cap": null,
-   "name": "Pacira BioSciences, Inc.",
-   "sic": "2834",
-   "sic_description": "Pharmaceutical Preparations",
-   "ticker": "PCRX"
   },
   "PCSA": {
    "cik": "0001533743",
@@ -6770,6 +6750,16 @@
    "sic": "2834",
    "sic_description": "Pharmaceutical Preparations",
    "ticker": "VERU"
+  },
+  "VESI": {
+   "cik": "0002000775",
+   "exchange": "Nasdaq",
+   "ir_url": "",
+   "market_cap": null,
+   "name": "Vesicor Therapeutics Holdings, Inc.",
+   "sic": "2836",
+   "sic_description": "Biological Products, (No Diagnostic Substances)",
+   "ticker": "VESI"
   },
   "VIR": {
    "cik": "0001706431",
