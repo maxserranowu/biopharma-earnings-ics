@@ -13,7 +13,7 @@ X-PUBLISHED-TTL:PT120M
 COLOR:seagreen
 BEGIN:VEVENT
 UID:JNJ-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:5
 DTSTART:20270126T213000Z
 DTEND:20270126T223000Z
@@ -53,7 +53,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:REGN-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:4
 DTSTART:20270128T213000Z
 DTEND:20270128T223000Z
@@ -93,7 +93,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:AMGN-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:4
 DTSTART:20270201T213000Z
 DTEND:20270201T223000Z
@@ -132,7 +132,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:PFE-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:4
 DTSTART:20270201T213000Z
 DTEND:20270201T223000Z
@@ -171,7 +171,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:ABBV-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:4
 DTSTART:20270202T213000Z
 DTEND:20270202T223000Z
@@ -210,7 +210,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:LLY-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:4
 DTSTART:20270202T130000Z
 DTEND:20270202T140000Z
@@ -249,7 +249,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:MRK-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:4
 DTSTART:20270202T213000Z
 DTEND:20270202T223000Z
@@ -289,48 +289,47 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:BMY-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
-SEQUENCE:3
+DTSTAMP:20261210T102737Z
+SEQUENCE:4
 DTSTART:20270203T213000Z
 DTEND:20270203T223000Z
-SUMMARY:CANCELLED: BMY Q4 2026 Earnings Call
+SUMMARY:BMY Q4 2026 Earnings Call (est. time)
 DESCRIPTION:BRISTOL MYERS SQUIBB CO\nTicker: BMY\nQuarter: Q4 2026\nDate/Ti
- me: Wednesday\, February 3\, 2027 at 4:30 PM ET  (estimated)\nStatus: Canc
- elled / withdrawn\n\nWebcast: Not yet published\nDial-In: Not yet publishe
- d\nInvestor Relations: Not yet published\nEarnings Release: Not yet publis
- hed\nPresentation: Not yet published\nReplay: Not yet published\n\nNo long
- er appears in any source\; treated as cancelled or withdrawn.\n\nSources: 
- finnhub\nLast updated: 2026-10-06T16:54:08Z  (revision 3)
+ me: Wednesday\, February 3\, 2027 at 4:30 PM ET  (estimated)\nStatus: Expe
+ cted (date not yet company-confirmed)\n\nWebcast: Not yet published\nDial-
+ In: Not yet published\nInvestor Relations: Not yet published\nEarnings Rel
+ ease: Not yet published\nPresentation: Not yet published\nReplay: Not yet 
+ published\n\nSources: finnhub\nLast updated: 2026-12-10T10:27:36Z  (revisi
+ on 4)
 X-ALT-DESC;FMTTYPE=text/html:<html><body style="font-family:Segoe UI\,Arial
  \,sans-serif\;font-size:11pt"><p><b>BRISTOL MYERS SQUIBB CO</b> (BMY)<br>Q
  4 2026 &middot\; Wednesday\, February 3\, 2027 at 4:30 PM ET  (estimated)<
- br><span style='color:#666'>Cancelled / withdrawn</span></p><table cellspa
- cing='0' cellpadding='0'><tr><td style='padding:2px 12px 2px 0'><b>Webcast
- </b></td><td style='padding:2px 0'><i>Not yet published</i></td></tr><tr><
- td style='padding:2px 12px 2px 0'><b>Dial-In</b></td><td style='padding:2p
- x 0'><i>Not yet published</i></td></tr><tr><td style='padding:2px 12px 2px
-  0'><b>Investor Relations</b></td><td style='padding:2px 0'><i>Not yet pub
- lished</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Earnings Rel
- ease</b></td><td style='padding:2px 0'><i>Not yet published</i></td></tr><
- tr><td style='padding:2px 12px 2px 0'><b>Presentation</b></td><td style='p
- adding:2px 0'><i>Not yet published</i></td></tr><tr><td style='padding:2px
-  12px 2px 0'><b>Replay</b></td><td style='padding:2px 0'><i>Not yet publis
- hed</i></td></tr></table><p>No longer appears in any source\; treated as c
- ancelled or withdrawn.</p><p style='color:#888\;font-size:9pt'>Sources: fi
- nnhub &middot\; Last updated 2026-10-06T16:54:08Z (rev 3)</p></body></html
- >
-STATUS:CANCELLED
+ br><span style='color:#666'>Expected (date not yet company-confirmed)</spa
+ n></p><table cellspacing='0' cellpadding='0'><tr><td style='padding:2px 12
+ px 2px 0'><b>Webcast</b></td><td style='padding:2px 0'><i>Not yet publishe
+ d</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Dial-In</b></td><
+ td style='padding:2px 0'><i>Not yet published</i></td></tr><tr><td style='
+ padding:2px 12px 2px 0'><b>Investor Relations</b></td><td style='padding:2
+ px 0'><i>Not yet published</i></td></tr><tr><td style='padding:2px 12px 2p
+ x 0'><b>Earnings Release</b></td><td style='padding:2px 0'><i>Not yet publ
+ ished</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Presentation<
+ /b></td><td style='padding:2px 0'><i>Not yet published</i></td></tr><tr><t
+ d style='padding:2px 12px 2px 0'><b>Replay</b></td><td style='padding:2px 
+ 0'><i>Not yet published</i></td></tr></table><p style='color:#888\;font-si
+ ze:9pt'>Sources: finnhub &middot\; Last updated 2026-12-10T10:27:36Z (rev 
+ 4)</p></body></html>
+STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Earnings,Biopharma
-LAST-MODIFIED:20261006T165408Z
+LAST-MODIFIED:20261210T102736Z
 CREATED:20260730T221607Z
 X-BIOPHARMA-TICKER:BMY
 X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:BIIB-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:3
 DTSTART:20270204T213000Z
 DTEND:20270204T223000Z
@@ -370,7 +369,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:GILD-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:3
 DTSTART:20270208T213000Z
 DTEND:20270208T223000Z
@@ -410,7 +409,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:VRTX-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:3
 DTSTART:20270210T213000Z
 DTEND:20270210T223000Z
@@ -451,7 +450,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:ELAN-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:3
 DTSTART:20270222T213000Z
 DTEND:20270222T223000Z
@@ -492,7 +491,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:JAZZ-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:3
 DTSTART:20270222T213000Z
 DTEND:20270222T223000Z
@@ -533,7 +532,7 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:UTHR-FY2026Q4@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:3
 DTSTART:20270223T213000Z
 DTEND:20270223T223000Z
@@ -574,45 +573,47 @@ X-BIOPHARMA-CONFIDENCE:estimated
 END:VEVENT
 BEGIN:VEVENT
 UID:JNJ-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
-SEQUENCE:2
+DTSTAMP:20261210T102737Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
-SUMMARY:JNJ Q1 2027 Earnings Call (time TBD)
+SUMMARY:CANCELLED: JNJ Q1 2027 Earnings Call
 DESCRIPTION:JOHNSON & JOHNSON\nTicker: JNJ\nQuarter: Q1 2027\nDate/Time: 20
- 27-04-12 - time to be announced\nStatus: Expected (date not yet company-co
- nfirmed)\n\nWebcast: Not yet published\nDial-In: Not yet published\nInvest
- or Relations: Not yet published\nEarnings Release: Not yet published\nPres
- entation: Not yet published\nReplay: Not yet published\n\nSources: finnhub
- \nLast updated: 2026-11-22T02:18:54Z  (revision 2)
+ 27-04-12 - time to be announced\nStatus: Cancelled / withdrawn\n\nWebcast:
+  Not yet published\nDial-In: Not yet published\nInvestor Relations: Not ye
+ t published\nEarnings Release: Not yet published\nPresentation: Not yet pu
+ blished\nReplay: Not yet published\n\nNo longer appears in any source\; tr
+ eated as cancelled or withdrawn.\n\nSources: finnhub\nLast updated: 2026-1
+ 2-10T10:27:36Z  (revision 3)
 X-ALT-DESC;FMTTYPE=text/html:<html><body style="font-family:Segoe UI\,Arial
  \,sans-serif\;font-size:11pt"><p><b>JOHNSON &amp\; JOHNSON</b> (JNJ)<br>Q1
   2027 &middot\; 2027-04-12 - time to be announced<br><span style='color:#6
- 66'>Expected (date not yet company-confirmed)</span></p><table cellspacing
- ='0' cellpadding='0'><tr><td style='padding:2px 12px 2px 0'><b>Webcast</b>
- </td><td style='padding:2px 0'><i>Not yet published</i></td></tr><tr><td s
- tyle='padding:2px 12px 2px 0'><b>Dial-In</b></td><td style='padding:2px 0'
- ><i>Not yet published</i></td></tr><tr><td style='padding:2px 12px 2px 0'>
- <b>Investor Relations</b></td><td style='padding:2px 0'><i>Not yet publish
- ed</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Earnings Release
- </b></td><td style='padding:2px 0'><i>Not yet published</i></td></tr><tr><
- td style='padding:2px 12px 2px 0'><b>Presentation</b></td><td style='paddi
- ng:2px 0'><i>Not yet published</i></td></tr><tr><td style='padding:2px 12p
- x 2px 0'><b>Replay</b></td><td style='padding:2px 0'><i>Not yet published<
- /i></td></tr></table><p style='color:#888\;font-size:9pt'>Sources: finnhub
-  &middot\; Last updated 2026-11-22T02:18:54Z (rev 2)</p></body></html>
-STATUS:TENTATIVE
+ 66'>Cancelled / withdrawn</span></p><table cellspacing='0' cellpadding='0'
+ ><tr><td style='padding:2px 12px 2px 0'><b>Webcast</b></td><td style='padd
+ ing:2px 0'><i>Not yet published</i></td></tr><tr><td style='padding:2px 12
+ px 2px 0'><b>Dial-In</b></td><td style='padding:2px 0'><i>Not yet publishe
+ d</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Investor Relation
+ s</b></td><td style='padding:2px 0'><i>Not yet published</i></td></tr><tr>
+ <td style='padding:2px 12px 2px 0'><b>Earnings Release</b></td><td style='
+ padding:2px 0'><i>Not yet published</i></td></tr><tr><td style='padding:2p
+ x 12px 2px 0'><b>Presentation</b></td><td style='padding:2px 0'><i>Not yet
+  published</i></td></tr><tr><td style='padding:2px 12px 2px 0'><b>Replay</
+ b></td><td style='padding:2px 0'><i>Not yet published</i></td></tr></table
+ ><p>No longer appears in any source\; treated as cancelled or withdrawn.</
+ p><p style='color:#888\;font-size:9pt'>Sources: finnhub &middot\; Last upd
+ ated 2026-12-10T10:27:36Z (rev 3)</p></body></html>
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Earnings,Biopharma
-LAST-MODIFIED:20261122T021854Z
+LAST-MODIFIED:20261210T102736Z
 CREATED:20260924T045500Z
 X-BIOPHARMA-TICKER:JNJ
 X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:ABBV-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
@@ -650,7 +651,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:BIIB-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
@@ -688,7 +689,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:REGN-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
@@ -727,7 +728,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:AMGN-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
@@ -765,7 +766,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:BMY-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
@@ -803,7 +804,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:LLY-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
@@ -841,7 +842,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:MRK-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
@@ -879,7 +880,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:JAZZ-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -919,7 +920,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:PFE-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -959,7 +960,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:VRTX-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
@@ -999,7 +1000,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:ELAN-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
@@ -1039,7 +1040,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:UTHR-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
@@ -1079,7 +1080,7 @@ X-BIOPHARMA-CONFIDENCE:unknown
 END:VEVENT
 BEGIN:VEVENT
 UID:GILD-FY2027Q1@biopharma-earnings.feeds
-DTSTAMP:20261209T210116Z
+DTSTAMP:20261210T102737Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
